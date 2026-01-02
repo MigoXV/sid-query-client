@@ -19,7 +19,9 @@ dependencies = [
 ]
 
 [tool.poetry]
-packages = [{include = "sid_query_client", from = "src"}]
+packages = [
+    {include = "sid_query_client", from = "src"},
+]
 
 [[tool.poetry.source]]
 name = "tuna"
